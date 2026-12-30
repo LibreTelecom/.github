@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="LibreTelecom — Open5GS, srsRAN, Private 5G/LTE, Private Telecommunication Systems">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="79.5%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#0d9488" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="55%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#94a3b8" fill-opacity="0.32"/>
+    </pattern>
+    <clipPath id="card-clip-light">
+      <rect x="0" y="0" width="1200" height="280" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Background -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#bg-light)"/>
+    <rect x="0" y="0" width="1200" height="280" fill="url(#grid-light)"/>
+    <rect x="0" y="0" width="1200" height="280" fill="url(#glow-light)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-line-light)"/>
+
+    <!-- Right-side cellular topology & RF wavefront motif -->
+    <g transform="translate(955, 140)">
+      <!-- Subtle outer hexagonal cell -->
+      <polygon points="0,-112 97,-56 97,56 0,112 -97,56 -97,-56"
+               fill="none" stroke="#0284c7" stroke-opacity="0.18" stroke-width="1.2"/>
+      <polygon points="0,-152 132,-76 132,76 0,152 -132,76 -132,-76"
+               fill="none" stroke="#64748b" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6"/>
+
+      <!-- Concentric RF wave arcs -->
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="82" fill="none" stroke="#0d9488" stroke-opacity="0.25" stroke-width="1.1" stroke-dasharray="8 8"/>
+      <circle cx="0" cy="0" r="120" fill="none" stroke="#0284c7" stroke-opacity="0.14" stroke-width="1"/>
+
+      <!-- Network links -->
+      <line x1="-150" y1="42" x2="0" y2="0" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="4 4"/>
+      <line x1="-132" y1="-64" x2="0" y2="0" stroke="#0d9488" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="4 4"/>
+      <line x1="0" y1="0" x2="128" y2="-48" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1.5"/>
+      <line x1="0" y1="0" x2="128" y2="52" stroke="#0d9488" stroke-opacity="0.55" stroke-width="1.5"/>
+      <line x1="128" y1="-48" x2="128" y2="52" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.2"/>
+
+      <!-- Center gNB node -->
+      <circle cx="0" cy="0" r="16" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+      <circle cx="0" cy="0" r="9" fill="none" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="0" cy="0" r="4" fill="#0284c7"/>
+
+      <!-- UE nodes (left) -->
+      <circle cx="-150" cy="42" r="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+      <circle cx="-150" cy="42" r="2.2" fill="#0284c7"/>
+      <circle cx="-132" cy="-64" r="5" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+      <circle cx="-132" cy="-64" r="1.8" fill="#0d9488"/>
+
+      <!-- Core / UPF nodes (right) -->
+      <rect x="116" y="-60" width="24" height="24" rx="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+      <circle cx="128" cy="-48" r="3" fill="#0284c7"/>
+
+      <rect x="116" y="40" width="24" height="24" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+      <circle cx="128" cy="52" r="3" fill="#0d9488"/>
+
+      <!-- Subtle technical node labels -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" letter-spacing="0.8">
+        <text x="-150" y="66" text-anchor="middle">UE</text>
+        <text x="-132" y="-78" text-anchor="middle">UE</text>
+        <text x="0" y="34" text-anchor="middle" fill="#0f172a" font-weight="600">gNB / eNB</text>
+        <text x="150" y="-44" text-anchor="start">5GC</text>
+        <text x="150" y="56" text-anchor="start">UPF</text>
+        <text x="-70" y="12" text-anchor="middle" font-size="10" fill="#64748b">Uu</text>
+        <text x="64" y="-36" text-anchor="middle" font-size="10" fill="#64748b">N2</text>
+        <text x="64" y="42" text-anchor="middle" font-size="10" fill="#64748b">N3</text>
+      </g>
+    </g>
+
+    <!-- Left-side brand & typography -->
+    <g transform="translate(72, 0)">
+      <text x="0" y="88"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+            font-size="12.5" font-weight="600" letter-spacing="2.8" fill="#0284c7">
+        OPEN SOURCE TELECOMMUNICATIONS
+      </text>
+
+      <text x="0" y="148"
+            font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+            font-size="56" font-weight="700" letter-spacing="-1.2" fill="#0f172a">
+        Libre<tspan fill="#0284c7">Telecom</tspan>
+      </text>
+
+      <text x="0" y="186"
+            font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+            font-size="18.5" font-weight="400" fill="#334155">
+        Private 5G / LTE Networks &amp; Self-Hosted Cellular Infrastructure
+      </text>
+
+      <!-- Minimal tag pills -->
+      <g transform="translate(0, 212)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">
+        <rect x="0" y="0" width="84" height="28" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.4" stroke-width="1"/>
+        <text x="42" y="18" text-anchor="middle" fill="#0369a1">Open5GS</text>
+
+        <rect x="96" y="0" width="76" height="28" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-opacity="0.4" stroke-width="1"/>
+        <text x="134" y="18" text-anchor="middle" fill="#0f766e">srsRAN</text>
+
+        <rect x="184" y="0" width="76" height="28" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="222" y="18" text-anchor="middle" fill="#1e293b">5G SA</text>
+
+        <rect x="272" y="0" width="98" height="28" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="321" y="18" text-anchor="middle" fill="#1e293b">LTE / EPC</text>
+      </g>
+    </g>
+
+    <!-- Subtle inner border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="15.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+</svg>
